@@ -1,0 +1,19 @@
+# Thanks for having me Stover school! 
+
+As mentioned, here are some links which might be useful / interesting.
+
+[Me on Twitter](https://twitter.com/mandieq) | [Me on LinkedIn](www.linkedin.com/in/mandieq)
+
+[This is IBM](https://www.ibm.com/marketing/uk-en/this-is-ibm/) (you might be surprised what IBM has done)
+
+![thisisibm](https://github.com/mandieq/stover/raw/master/this_is_ibm.png)
+
+Recent things my job has led me to do:
+
+Visit NASA:
+
+![Saturn V](https://github.com/mandieq/stover/raw/master/rocket.png)
+
+Create a digital twin of a digger:
+
+![digger](https://github.com/mandieq/stover/raw/master/digger.gif)
