@@ -2,9 +2,11 @@
 
 As mentioned, here are some links which might be useful / interesting.
 
-[Me on Twitter](https://twitter.com/mandieq) | [Me on LinkedIn](www.linkedin.com/in/mandieq)
+[Mandie on Twitter](https://twitter.com/mandieq) | [Mandie on LinkedIn](www.linkedin.com/in/mandieq)
 
-[This is IBM](https://www.ibm.com/marketing/uk-en/this-is-ibm/) (you might be surprised what IBM has done)
+More information about [Working at IBM](https://www.ibm.com/uk-en/employment/index.html) - including straight from school or after university.
+
+You might be surprised what IBM has done: [This is IBM](https://www.ibm.com/marketing/uk-en/this-is-ibm/)
 
 ![thisisibm](https://github.com/mandieq/stover/raw/master/this_is_ibm.png)
 
