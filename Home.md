@@ -10,6 +10,10 @@ As mentioned, here are some links which might be useful / interesting.
 
 Recent things my job has led me to do:
 
+Travel the world:
+
+![travel](https://github.com/mandieq/stover/raw/master/travel.png)
+
 Visit NASA:
 
 ![Saturn V](https://github.com/mandieq/stover/raw/master/rocket.png)
