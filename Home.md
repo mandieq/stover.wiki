@@ -17,3 +17,7 @@ Visit NASA:
 Create a digital twin of a digger:
 
 ![digger](https://github.com/mandieq/stover/raw/master/digger.gif)
+
+Have [various videos on Youtube](https://www.youtube.com/results?search_query=mandie+quartly)
+
+![yt](https://github.com/mandieq/stover/raw/master/youtube.png)
