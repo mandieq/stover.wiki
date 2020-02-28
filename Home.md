@@ -1,4 +1,4 @@
-# Thanks for having me Stover school! 
+# Thanks for having me Stover School! 
 
 As mentioned, here are some links which might be useful / interesting.
 
