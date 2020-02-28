@@ -17,6 +17,7 @@ Travel the world:
 Visit NASA:
 
 ![Saturn V](https://github.com/mandieq/stover/raw/master/rocket.png)
+![Control room](https://github.com/mandieq/stover/raw/master/nasa2.jpg)
 
 Create a digital twin of a digger:
 
@@ -26,4 +27,4 @@ Have [various videos on Youtube](https://www.youtube.com/results?search_query=ma
 
 ![yt](https://github.com/mandieq/stover/raw/master/youtube.png)
 
-And lots more... 
+And lots lots more... 
